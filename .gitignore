@@ -1,0 +1,44 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+*.log
+.DS_Store
+.env
+*.local
+
+# ── 运行时产物：绝不该进仓库 ──
+# 登录凭证（含 SESSDATA，等于你的登录态）
+credential.json
+bili_credential.json
+# 登录过程中的二维码快照（含 qrcode_key 和图片）
+login.json
+qr.png
+# 个人配置与活动记录
+config.json
+daily.json
+ledger.jsonl
+replied.json
+visibility.json
+learned.jsonl
+live.md
+interact.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 本地转写（Whisper）：模型和音频都不该进仓库
+.venv-asr/
+.hf-cache/
+py/tmp/
+*.m4a
+*.webm
+
+# 临时脚本 / 截图
+tests/_p*.py
+tests/_dbg_*
+tests/verify_*
+tests/_scan_*
+tests/_sanitize*
+topbar*.png
+*.bak-*
